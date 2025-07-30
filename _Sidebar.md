@@ -1,6 +1,6 @@
 # 🧭 Navigation
 
-- [Home](Home)
+- [Home]()
 
 ## ✍️ Create a Gesture
 - [Accessing the Create Gesture Screen](Accessing-the-Create-Gesture-Screen)
