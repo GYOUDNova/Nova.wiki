@@ -23,7 +23,7 @@ Once the "Create Gesture" screen is open there are two ways to create a gesture.
 4.  **Take the Image:** Click the "Take Image" button to capture the current frame from the camera feed.
     * **Error Troubleshooting:** If an error occurs, ensure your gesture is fully visible in the camera's view and that your camera's resolution is set to at least 720p.
 
-### Method Two - Uploading a picture
+### Method Two - Uploading a Picture
 
 1.  **Click the "Upload Image" button:** Instead of selecting a camera, click the button that says "Upload Image".
 2.  **Select an image:** Use the file explorer to select an image to upload.
