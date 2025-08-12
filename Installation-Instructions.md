@@ -16,7 +16,7 @@ Install each of the following Git URLs **one at a time** using the URL option:
 
     https://github.com/gilzoide/unity-sqlite-net.git
     https://github.com/GYOUDNova/NOVA-Mediapipe-Package.git#v0.16.2
-    https://github.com/GYOUDNova/Nova.git#v1.0.0-beta
+    https://github.com/GYOUDNova/Nova.git#v1.0.0
 
 ---
 
