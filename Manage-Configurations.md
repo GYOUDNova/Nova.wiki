@@ -2,7 +2,7 @@ Included in the package is a configuration menu. Here, a developer will be able 
 
 ![image](https://github.com/user-attachments/assets/8b76538f-1933-4483-b821-bdc1b3563e9e)
 
-When the sunscreen is opened, the following screen will be shown
+When the subscreen is opened, the following screen will be shown
 
 ![image](https://github.com/user-attachments/assets/cc0c9a45-561f-44e8-9c93-8055414a2273)
 
