@@ -35,7 +35,7 @@ Once the "Create Gesture" screen is open there are two ways to create a gesture.
 After successfully capturing the image, you will need to name and save it:
 
 1.  **Name the Gesture:** In the designated text field, enter a descriptive name for your gesture (e.g., `peace_sign`).
-2.  **Give the gesture a category:** You can now add a category to your gesture. This can be used later in the Gesture List for sorting/Filtering
+2.  **Give the gesture a category:** You can now add a category to your gesture. This can be used later in the Gesture List for Sorting/Filtering
 3.  **Normalization:** Please be aware that the Name and Category of the gestures will be normalized when you save them. This means the first letter will be capitalized. ex. oNe FiNgEr -> One Finger
 4.  **Save the Image:** Click the "Save Image" button.
     * **Error: Gesture Exists:** If a message indicates that the gesture name already exists in the database, you will need to choose a different name.
